@@ -495,7 +495,7 @@
 <div class="divider"></div>
 
 <!-- SPOTIFY WRAPPED -->
-<section id="breakdowns-featured" style="padding: 56px 64px 32px;">
+<section id="breakdowns-featured" style="padding: 32px 64px 24px;">
   <div class="case-type">Brand Analysis</div>
 
   <div class="sw-hero reveal">
@@ -505,18 +505,37 @@
       <p>An analysis of how Spotify Wrapped became more than a year-end recap. It became a global marketing engine built on personalization, shareability, and identity.</p>
     </div>
     <video class="sw-phone" autoplay muted loop playsinline style="max-height:420px; width:100%;">
-  <source src="spotify-wrapped-gift-loop-v2.mp4" type="video/mp4">
-</video>
+      <source src="spotify-wrapped-gift-loop-v2.mp4" type="video/mp4">
+    </video>
   </div>
 
   <div class="sw-statement reveal">
     <p>The best marketing doesn't feel like marketing at all. <span class="accent">It feels like a gift.</span></p>
   </div>
 
+  <style>
+    #breakdowns-featured .sw-hero { margin-bottom: 0; }
+    #breakdowns-featured .sw-statement { padding: 24px 16px; margin-top: 20px; }
+    #breakdowns-featured .sw-intro { margin-top: 24px; }
+    #breakdowns-featured .sw-intro p { margin-bottom: 14px; }
+    #breakdowns-featured .sw-intro p:last-child { margin-bottom: 0; }
+    #breakdowns-featured .sw-source { margin-top: 24px; padding-top: 12px; }
+    #breakdowns-featured details[open] .reveal { opacity:1; transform:none; }
+    @media (max-width:768px) {
+      #breakdowns-featured { padding:28px 24px 20px !important; }
+      #breakdowns-featured .sw-statement { padding:20px 8px; }
+      #breakdowns-featured .sw-statement p { white-space:normal; }
+      #breakdowns-featured .sw-intro { margin-top:20px; }
+    }
+  </style>
+  <details style="margin-top:20px;">
+    <summary style="cursor:pointer; color:var(--rose-dark); font-size:14px; font-weight:500; padding:14px 24px; border:1px solid var(--border); border-radius:40px; width:fit-content;">Explore the full analysis</summary>
+    <div style="margin-top:32px;">
   <div class="sw-intro reveal">
     <p>They turned cold analytics into something emotional. Your music taste feels tied to your identity, so seeing it reflected back does not feel like a data report. It feels like being seen.</p>
     <p>And then something even more powerful happens: people share it. Every person who uploads their Wrapped is doing Spotify's marketing for them, completely voluntarily, to their entire following.</p>
   </div>
+
 
   <div class="sw-block">
     <div class="sw-eyebrow">01 <span>/</span> The Overview</div>
@@ -595,6 +614,9 @@
       </div>
     </div>
   </div>
+
+    </div>
+  </details>
 
   <p class="sw-source">Concept analysis, not affiliated with Spotify.</p>
 </section>
